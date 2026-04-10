@@ -1,0 +1,47 @@
+.d-flex {
+  display: flex;
+  height: 100vh;
+}
+
+.main {
+  width: 20%;
+  background-color: #1e1e2f;
+  color: white;
+  padding: 20px;
+}
+
+.main h1 {
+  margin-bottom: 30px;
+}
+.btn1, .btn0,.btn2, .btn3 {
+  margin: 15px 0;
+}
+
+.btn1 a, .btn2 a, .btn3 a,.btn0 a {
+  display: block;
+  text-decoration: none;
+  background-color: #4a4aff;
+  color: white;
+  font-size:20px;
+  font-weight: bold;
+  padding: 10px;
+  text-align: center;
+  border-radius: 6px;
+  transition: 0.3s;
+  border-radius:20px;
+}
+
+
+.btn1 a:hover, .btn2 a:hover, .btn3 a:hover,.btn0 a:hover{
+  background-color: #2f2fff;
+  color: orange;
+}
+
+.right {
+  width: 80%;
+  background-color: #f5f5f5;
+
+}
+.text-center {
+  text-align: center;
+}
